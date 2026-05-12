@@ -1,0 +1,103 @@
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa sin errores
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa
+Proceso de confirmación ejecutado
+Reserva confirmada para didier
+Confirmación exitosa
+Proceso de confirmación ejecutado
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Sala Premium
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CANCELADA | Cliente: didier | Servicio: Sala Premium
+Fin del proceso de cancelación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Computadores
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Python
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Sala Premium
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CANCELADA | Cliente: didier | Servicio: Sala Premium
+Fin del proceso de cancelación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Computadores
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Python
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Sala Premium
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CANCELADA | Cliente: didier | Servicio: Sala Premium
+Fin del proceso de cancelación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Computadores
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Python
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Sala Premium
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CANCELADA | Cliente: didier | Servicio: Sala Premium
+Fin del proceso de cancelación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Computadores
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Python
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Sala Premium
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CANCELADA | Cliente: didier | Servicio: Sala Premium
+Fin del proceso de cancelación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Computadores
+Confirmación realizada correctamente
+Fin del proceso de confirmación
+RESERVA CONFIRMADA | Cliente: didier | Servicio: Python
+Confirmación realizada correctamente
+Fin del proceso de confirmación
